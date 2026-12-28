@@ -4,13 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Personal portfolio of Biruntha R, Computer Science and Engineering student interested in programming and technology.">
-<title>Biruntha R | Personal Portfolio</title>
+<meta name="description" content="Biruntha R - Computer Science Engineering student and aspiring Data Analyst.">
+<title>Biruntha R | Portfolio</title>
 
 <style>
 :root {
     --peach: #FAD1C3;
-    --cream: #FFF4EC;
+    --light-peach: #FCE5DC;
+    --cream: #FFF7F2;
     --rose: #B87968;
     --brown: #704C43;
     --dark: #49332D;
@@ -26,116 +27,244 @@
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: var(--cream);
+    background: linear-gradient(135deg, #FFF7F2, #FCE5DC, #FFF4EC);
     color: var(--dark);
     line-height: 1.7;
+    overflow-x: hidden;
 }
 
+html {
+    scroll-padding-top: 100px;
+}
+
+/* BACKGROUND DECORATION */
+
+.background-shape {
+    position: fixed;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.45;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.shape-one {
+    background: #EFB7A5;
+    top: 100px;
+    left: -100px;
+}
+
+.shape-two {
+    background: #E9C5B7;
+    right: -100px;
+    top: 450px;
+}
+
+/* NAVIGATION */
+
 header {
-    background: var(--white);
-    padding: 17px 7%;
+    position: sticky;
+    top: 12px;
+    z-index: 1000;
+    margin: 12px auto;
+    width: 92%;
+    padding: 15px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    box-shadow: 0 2px 12px #704c4315;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(112,76,67,0.08);
 }
 
 .logo {
-    font-size: 24px;
-    font-weight: bold;
+    font-size: 23px;
+    font-weight: 800;
     color: var(--brown);
 }
 
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 17px;
+    gap: 18px;
 }
 
 nav a {
     color: var(--brown);
     text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: 650;
+    transition: 0.3s;
 }
 
 nav a:hover {
     color: var(--rose);
 }
 
+/* HERO */
+
 .hero {
-    min-height: 470px;
-    background: linear-gradient(120deg, var(--peach), var(--cream));
+    min-height: 570px;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 90px 10%;
+    padding: 90px 8%;
 }
 
 .hero-content {
-    max-width: 750px;
+    max-width: 800px;
+    animation: fadeUp 1s ease;
+}
+
+.hero-label {
+    display: inline-block;
+    background: rgba(255,255,255,0.6);
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 8px 20px;
+    color: var(--brown);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 22px;
 }
 
 .hero h1 {
-    font-size: 48px;
-    color: var(--brown);
-    margin-bottom: 10px;
+    font-size: clamp(38px, 6vw, 65px);
+    color: var(--dark);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--rose);
 }
 
 .hero h3 {
-    color: var(--rose);
     font-size: 22px;
+    color: var(--brown);
+    margin-top: 15px;
 }
 
 .hero p {
-    margin: 18px 0;
+    max-width: 650px;
+    margin: 20px auto;
     font-size: 16px;
+    color: #71554D;
+}
+
+.hero-buttons {
+    margin-top: 28px;
 }
 
 .btn {
     display: inline-block;
-    background: var(--rose);
-    color: white;
     text-decoration: none;
     padding: 12px 27px;
     border-radius: 30px;
-    margin-top: 15px;
-    font-weight: 600;
+    margin: 7px;
+    font-weight: 700;
     transition: 0.3s;
 }
 
-.btn:hover {
-    background: var(--brown);
-    transform: translateY(-2px);
+.btn-primary {
+    background: var(--rose);
+    color: white;
+    box-shadow: 0 5px 15px #B8796840;
 }
+
+.btn-secondary {
+    color: var(--brown);
+    border: 1px solid var(--rose);
+    background: rgba(255,255,255,0.4);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #704C4325;
+}
+
+/* COMMON SECTIONS */
 
 section {
-    padding: 65px 9%;
-    scroll-margin-top: 80px;
+    padding: 75px 9%;
+    scroll-margin-top: 95px;
 }
 
-.section-title {
+.section-heading {
     text-align: center;
-    color: var(--brown);
-    font-size: 30px;
-    margin-bottom: 35px;
+    margin-bottom: 42px;
 }
 
-.about {
+.section-heading h2 {
+    color: var(--brown);
+    font-size: 32px;
+}
+
+.section-heading p {
+    color: var(--rose);
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.58);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.85);
+    border-radius: 20px;
+    box-shadow: 0 8px 28px rgba(112,76,67,0.08);
+    padding: 28px;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(112,76,67,0.13);
+}
+
+/* ABOUT */
+
+.about-card {
     max-width: 850px;
     margin: auto;
     text-align: center;
-    font-size: 17px;
+    font-size: 16px;
 }
 
-.light-section {
-    background: var(--white);
+/* QUICK DETAILS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: 40px auto 0;
 }
+
+.stat-card {
+    text-align: center;
+    padding: 22px;
+}
+
+.stat-card h3 {
+    color: var(--rose);
+    font-size: 29px;
+}
+
+.stat-card p {
+    color: var(--brown);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* EDUCATION */
 
 .grid {
     display: grid;
@@ -143,92 +272,241 @@ section {
     gap: 22px;
 }
 
-.card {
-    background: white;
-    border-radius: 14px;
-    padding: 25px;
-    box-shadow: 0 4px 15px #704c4310;
-    border: 1px solid #F4DCD2;
-    transition: transform .3s, box-shadow .3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px #704c4320;
-}
-
-.card h3 {
+.glass-card h3 {
     color: var(--rose);
+    font-size: 19px;
     margin-bottom: 10px;
 }
 
-.card p {
-    font-size: 15px;
+.glass-card p {
+    font-size: 14px;
     margin-bottom: 5px;
+}
+
+.info-label {
+    display: inline-block;
+    color: var(--brown);
+    background: var(--light-peach);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* SKILLS */
+
+.skill-group {
+    margin-bottom: 35px;
+}
+
+.skill-group h3 {
+    text-align: center;
+    color: var(--rose);
+    margin-bottom: 20px;
 }
 
 .skills {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 14px;
+    gap: 13px;
 }
 
 .skills span {
-    background: var(--peach);
-    color: var(--brown);
-    padding: 11px 22px;
+    background: rgba(255,255,255,0.65);
+    border: 1px solid #EBC8BB;
     border-radius: 25px;
-    font-weight: 600;
-    border: 1px solid #EDB9A8;
+    padding: 10px 20px;
+    color: var(--brown);
+    font-weight: 650;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-.subheading {
-    text-align: center;
-    color: var(--rose);
-    margin: 30px 0 18px;
+.skills span:hover {
+    background: var(--peach);
+    transform: translateY(-3px);
+}
+
+/* PROJECT FILTERS */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    cursor: pointer;
+    border: 1px solid #DAB4A7;
+    background: rgba(255,255,255,0.65);
+    color: var(--brown);
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--rose);
+    color: white;
+    border-color: var(--rose);
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-card p {
+    margin-bottom: 8px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.project-tags span {
+    background: var(--light-peach);
+    color: var(--brown);
+    border-radius: 15px;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 700;
 }
 
 .project-link {
     display: inline-block;
-    margin-top: 12px;
+    margin-top: 18px;
     color: var(--rose);
-    font-weight: bold;
     text-decoration: none;
+    font-weight: 800;
 }
 
 .project-link:hover {
-    color: var(--brown);
-    text-decoration: underline;
+    color: var(--dark);
 }
 
-.contact {
+.project-card[hidden] {
+    display: none;
+}
+
+/* INTERNSHIP */
+
+.internship-card {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* CERTIFICATIONS */
+
+.certificate-card {
     text-align: center;
 }
 
-.contact a {
-    display: inline-block;
-    margin: 10px;
-    color: var(--rose);
-    font-weight: bold;
-    text-decoration: none;
+/* CONTACT */
+
+.contact-card {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
 }
 
-.contact a:hover {
-    color: var(--brown);
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
 }
+
+.contact-links a {
+    text-decoration: none;
+    color: var(--brown);
+    font-weight: 700;
+    background: rgba(255,255,255,0.7);
+    border: 1px solid #EBC8BB;
+    border-radius: 25px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: var(--rose);
+    color: white;
+}
+
+/* FOOTER */
 
 footer {
     text-align: center;
     background: var(--brown);
     color: white;
-    padding: 23px;
+    padding: 25px;
+    font-size: 13px;
 }
 
-@media(max-width:700px) {
+/* BACK TO TOP */
+
+#topButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: none;
+    border: none;
+    background: var(--rose);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #704C4340;
+    z-index: 999;
+}
+
+#topButton:hover {
+    background: var(--brown);
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
     header {
         justify-content: center;
-        gap: 12px;
     }
 
     nav {
@@ -236,20 +514,52 @@ footer {
         gap: 12px;
     }
 
-    .hero h1 {
-        font-size: 34px;
+    .hero {
+        min-height: 500px;
+    }
+}
+
+@media(max-width:600px) {
+    header {
+        width: 95%;
+        padding: 14px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 6%;
     }
 
     .hero h3 {
-        font-size: 19px;
+        font-size: 18px;
     }
 
     section {
-        padding: 45px 6%;
+        padding: 55px 6%;
     }
 
-    .section-title {
-        font-size: 26px;
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .glass-card {
+        padding: 22px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }
 </style>
@@ -257,8 +567,13 @@ footer {
 
 <body>
 
+<div class="background-shape shape-one"></div>
+<div class="background-shape shape-two"></div>
+
+<!-- NAVIGATION -->
+
 <header>
-    <div class="logo">Biruntha R</div>
+    <div class="logo">Biruntha R.</div>
 
     <nav>
         <a href="#home">Home</a>
@@ -276,26 +591,44 @@ footer {
 
 <section class="hero" id="home">
     <div class="hero-content">
-        <h1>Hello, I'm Biruntha R</h1>
-        <h3>Computer Science Engineering Student</h3>
+
+        <div class="hero-label">
+            COMPUTER SCIENCE ENGINEERING STUDENT
+        </div>
+
+        <h1>Hello, I'm <span>Biruntha R.</span></h1>
+
+        <h3>Aspiring Data Analyst | Technology Enthusiast</h3>
 
         <p>
-            Passionate about technology, programming,
-            creativity and continuous learning.
-            I enjoy exploring new ideas and building
-            meaningful projects through technology.
+            I am passionate about technology, programming
+            and continuous learning. I enjoy exploring new
+            concepts, developing practical applications and
+            building my skills for a career in technology.
         </p>
 
-        <a href="#about" class="btn">Discover More</a>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+                Explore My Projects →
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+                Contact Me
+            </a>
+        </div>
+
     </div>
 </section>
 
 <!-- ABOUT -->
 
 <section id="about">
-    <h2 class="section-title">About Me</h2>
+    <div class="section-heading reveal">
+        <h2>About Me</h2>
+        <p>A little introduction about myself</p>
+    </div>
 
-    <div class="about">
+    <div class="glass-card about-card reveal">
         <p>
             I am Biruntha R, currently pursuing B.E.
             Computer Science and Engineering at
@@ -306,38 +639,64 @@ footer {
             I enjoy learning new skills, solving problems
             and developing practical applications.
 
-            My goal is to continuously improve my knowledge
-            and build a successful career in the technology field.
+            I am currently exploring Data Analytics and
+            strengthening my technical knowledge through
+            continuous learning and hands-on practice.
+            My goal is to grow professionally and contribute
+            to meaningful technology-driven solutions.
         </p>
+    </div>
+
+    <div class="stats-grid reveal">
+
+        <div class="glass-card stat-card">
+            <h3>03</h3>
+            <p>Academic Projects</p>
+        </div>
+
+        <div class="glass-card stat-card">
+            <h3>7.74</h3>
+            <p>Current CGPA / 10</p>
+        </div>
+
+        <div class="glass-card stat-card">
+            <h3>2028</h3>
+            <p>Graduation Year</p>
+        </div>
+
     </div>
 </section>
 
 <!-- EDUCATION -->
 
-<section class="light-section" id="education">
-    <h2 class="section-title">Education</h2>
+<section id="education">
+    <div class="section-heading reveal">
+        <h2>Education</h2>
+        <p>My academic journey</p>
+    </div>
 
     <div class="grid">
 
-        <div class="card">
+        <div class="glass-card reveal">
             <h3>B.E. Computer Science and Engineering</h3>
             <p>Ramco Institute of Technology</p>
+            <p>Rajapalayam</p>
             <p>2024 – 2028</p>
-            <p><b>CGPA:</b> 7.74 / 10</p>
+            <span class="info-label">CGPA: 7.74 / 10</span>
         </div>
 
-        <div class="card">
+        <div class="glass-card reveal">
             <h3>Higher Secondary (12th)</h3>
             <p>Kalaivani Matric Higher Secondary School</p>
             <p>2022 – 2024</p>
-            <p><b>Percentage:</b> 84.5%</p>
+            <span class="info-label">84.5%</span>
         </div>
 
-        <div class="card">
+        <div class="glass-card reveal">
             <h3>SSLC (10th)</h3>
             <p>St. Francis De Sales Matric High School</p>
             <p>2020 – 2021</p>
-            <p><b>Percentage:</b> 80.8%</p>
+            <span class="info-label">80.8%</span>
         </div>
 
     </div>
@@ -346,43 +705,59 @@ footer {
 <!-- SKILLS -->
 
 <section id="skills">
-    <h2 class="section-title">Technical Skills</h2>
-
-    <div class="skills">
-        <span>Python</span>
-        <span>Java</span>
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>SQL</span>
-        <span>MySQL</span>
-        <span>Excel</span>
-        <span>React</span>
-        <span>FastAPI</span>
-        <span>Git</span>
-        <span>GitHub</span>
+    <div class="section-heading reveal">
+        <h2>Technical Skills</h2>
+        <p>Technologies and tools I work with</p>
     </div>
 
-    <h3 class="subheading">Currently Learning</h3>
+    <div class="skill-group reveal">
+        <h3>Technical Skills</h3>
 
-    <div class="skills">
-        <span>Data Analytics</span>
-        <span>Power BI</span>
-        <span>Statistics</span>
-        <span>Advanced SQL</span>
+        <div class="skills">
+            <span>Python</span>
+            <span>Java</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>SQL</span>
+            <span>MySQL</span>
+            <span>Excel</span>
+            <span>React</span>
+            <span>FastAPI</span>
+            <span>Git</span>
+            <span>GitHub</span>
+        </div>
+    </div>
+
+    <div class="skill-group reveal">
+        <h3>Currently Learning</h3>
+
+        <div class="skills">
+            <span>Data Analytics</span>
+            <span>Power BI</span>
+            <span>Statistics</span>
+            <span>Advanced SQL</span>
+        </div>
     </div>
 </section>
 
 <!-- PROJECTS -->
 
-<section class="light-section" id="projects">
-    <h2 class="section-title">My Projects</h2>
+<section id="projects">
+    <div class="section-heading reveal">
+        <h2>My Projects</h2>
+        <p>Some of my academic and development work</p>
+    </div>
+
+    <div class="filters reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="networks">Computer Networks</button>
+    </div>
 
     <div class="grid">
 
-        <!-- PROJECT 1 -->
-
-        <div class="card">
+        <div class="glass-card project-card reveal" data-category="fullstack">
             <h3>Student Placement Readiness Tracker</h3>
 
             <p>
@@ -392,18 +767,20 @@ footer {
                 and mentor dashboards.
             </p>
 
-            <p><b>Technologies:</b> Python, Flask, Excel</p>
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Excel</span>
+            </div>
 
             <a class="project-link"
                href="https://github.com/biruntharamesh40-netizen/Student-Placement-Readiness-Tracker"
                target="_blank" rel="noopener noreferrer">
-                View Project →
+                View GitHub Project →
             </a>
         </div>
 
-        <!-- PROJECT 2 -->
-
-        <div class="card">
+        <div class="glass-card project-card reveal" data-category="fullstack">
             <h3>Client Project Tracking System</h3>
 
             <p>
@@ -412,19 +789,20 @@ footer {
                 database integration.
             </p>
 
-            <p><b>Domain:</b> Full Stack Development</p>
-            <p><b>Technologies:</b> Python, Flask, MySQL</p>
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>MySQL</span>
+            </div>
 
             <a class="project-link"
                href="https://github.com/biruntharamesh40-netizen/Client-Project-Tracking-System"
                target="_blank" rel="noopener noreferrer">
-                View Project →
+                View GitHub Project →
             </a>
         </div>
 
-        <!-- PROJECT 3 -->
-
-        <div class="card">
+        <div class="glass-card project-card reveal" data-category="networks">
             <h3>QoS-Based Network Packet Scheduling</h3>
 
             <p>
@@ -433,12 +811,16 @@ footer {
                 scheduling techniques.
             </p>
 
-            <p><b>Domain:</b> Computer Networks</p>
+            <div class="project-tags">
+                <span>Computer Networks</span>
+                <span>QoS</span>
+                <span>Packet Scheduling</span>
+            </div>
 
             <a class="project-link"
                href="https://github.com/biruntharamesh40-netizen/QoS-Based-Network-Packet-Scheduling-CN"
                target="_blank" rel="noopener noreferrer">
-                View Project →
+                View GitHub Project →
             </a>
         </div>
 
@@ -448,63 +830,73 @@ footer {
 <!-- INTERNSHIP -->
 
 <section id="internship">
-    <h2 class="section-title">Internship Experience</h2>
+    <div class="section-heading reveal">
+        <h2>Internship Experience</h2>
+        <p>Practical learning and professional exposure</p>
+    </div>
 
-    <div class="grid">
+    <div class="glass-card internship-card reveal">
+        <h3>Full Stack Development Intern</h3>
 
-        <div class="card">
-            <h3>Full Stack Development Intern</h3>
+        <p><b>Raam TechLink – Sivakasi</b></p>
+        <p>June 2026</p>
 
-            <p><b>Raam TechLink</b> – Sivakasi</p>
-            <p>June 2026</p>
+        <p>
+            Gained practical exposure to backend
+            development using FastAPI and frontend
+            development using React. Worked with
+            Node.js, MongoDB and Git/GitHub during
+            the internship.
+        </p>
 
-            <p>
-                Gained practical exposure to backend
-                development using FastAPI and frontend
-                development using React. Worked with
-                Node.js, MongoDB and Git/GitHub during
-                the internship.
-            </p>
+        <div class="project-tags">
+            <span>FastAPI</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>GitHub</span>
         </div>
-
     </div>
 </section>
 
 <!-- CERTIFICATES -->
 
-<section class="light-section" id="certificates">
-    <h2 class="section-title">Certifications & Achievements</h2>
+<section id="certificates">
+    <div class="section-heading reveal">
+        <h2>Certifications & Achievements</h2>
+        <p>Learning milestones and accomplishments</p>
+    </div>
 
     <div class="grid">
 
-        <div class="card">
+        <div class="glass-card certificate-card reveal">
             <h3>Python for Data Science</h3>
             <p>NPTEL – IIT Madras</p>
-            <p>Elite Certification</p>
+            <span class="info-label">Elite Certification</span>
         </div>
 
-        <div class="card">
+        <div class="glass-card certificate-card reveal">
             <h3>Database Management Systems</h3>
             <p>NPTEL – IIT Kharagpur</p>
-            <p>Elite Certification</p>
+            <span class="info-label">Elite Certification</span>
         </div>
 
-        <div class="card">
+        <div class="glass-card certificate-card reveal">
             <h3>Cloud Computing Foundation</h3>
             <p>Coursera</p>
         </div>
 
-        <div class="card">
+        <div class="glass-card certificate-card reveal">
             <h3>Endpoint Security</h3>
             <p>Cisco</p>
         </div>
 
-        <div class="card">
+        <div class="glass-card certificate-card reveal">
             <h3>MongoDB Academy</h3>
             <p>Completed multiple learning badges</p>
         </div>
 
-        <div class="card">
+        <div class="glass-card certificate-card reveal">
             <h3>Professional Membership</h3>
             <p>IEI and ISTE</p>
         </div>
@@ -515,27 +907,34 @@ footer {
 <!-- CONTACT -->
 
 <section id="contact">
-    <h2 class="section-title">Let's Connect</h2>
+    <div class="section-heading reveal">
+        <h2>Let's Connect</h2>
+        <p>Thank you for visiting my portfolio</p>
+    </div>
 
-    <div class="contact">
+    <div class="glass-card contact-card reveal">
+
+        <h3>Have an opportunity or want to connect?</h3>
 
         <p>
-            Thank you for visiting my portfolio!
-            Feel free to connect with me.
+            Feel free to explore my work and connect with me
+            through my professional profiles.
         </p>
 
-        <a href="https://github.com/biruntharamesh40-netizen"
-           target="_blank" rel="noopener noreferrer">
-            GitHub
-        </a>
+        <div class="contact-links">
 
-        <a href="https://www.linkedin.com/"
-           target="_blank" rel="noopener noreferrer">
-            LinkedIn
-        </a>
+            <a href="https://github.com/biruntharamesh40-netizen"
+               target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
 
-        <p style="margin-top:20px;">
-            Email: biruntharamesh40@gmail.com
+            <!-- Replace # with your actual LinkedIn profile URL -->
+            <!-- <a href="YOUR_LINKEDIN_URL" target="_blank">LinkedIn ↗</a> -->
+
+        </div>
+
+        <p style="margin-top:22px;">
+            Email: Add your professional email address here
         </p>
 
     </div>
@@ -544,9 +943,68 @@ footer {
 <!-- FOOTER -->
 
 <footer>
-    <p>© 2026 Biruntha R | Personal Portfolio</p>
-    <p>Designed with passion and continuous learning.</p>
+    <p>© 2026 Biruntha R. All Rights Reserved.</p>
+    <p>Designed with creativity and continuous learning.</p>
 </footer>
+
+<button id="topButton" aria-label="Back to top">↑</button>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// PROJECT FILTER
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        projectCards.forEach(card => {
+            const category = card.dataset.category;
+
+            card.hidden = !(filter === "all" || category === filter);
+        });
+    });
+});
+
+// SCROLL REVEAL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// BACK TO TOP BUTTON
+
+const topButton = document.getElementById("topButton");
+
+window.addEventListener("scroll", () => {
+    topButton.style.display = window.scrollY > 350 ? "block" : "none";
+});
+
+topButton.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+</script>
 
 </body>
 </html>
