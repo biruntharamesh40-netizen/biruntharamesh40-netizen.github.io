@@ -1,1 +1,500 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biruntha R | Personal Portfolio</title>
+
+<style>
+:root {
+    --peach: #FAD1C3;
+    --cream: #FFF4EC;
+    --rose: #B87968;
+    --brown: #704C43;
+    --dark: #49332D;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--white);
+    padding: 17px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #704c4315;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--brown);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+nav a {
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--rose);
+}
+
+.hero {
+    min-height: 470px;
+    background: linear-gradient(120deg, #FAD1C3, #FFF4EC);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 90px 10%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: var(--brown);
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    color: var(--rose);
+    font-size: 22px;
+}
+
+.hero p {
+    margin: 18px 0;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--rose);
+    color: white;
+    text-decoration: none;
+    padding: 12px 27px;
+    border-radius: 30px;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: var(--brown);
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--brown);
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+}
+
+.light-section {
+    background: #FFFFFF;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 4px 15px #704c4310;
+    border: 1px solid #F4DCD2;
+    transition: transform .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: var(--rose);
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.skills span {
+    background: var(--peach);
+    color: var(--brown);
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-weight: 600;
+    border: 1px solid #EDB9A8;
+}
+
+.subheading {
+    text-align: center;
+    color: var(--rose);
+    margin: 30px 0 18px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--rose);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    color: var(--brown);
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact a {
+    display: inline-block;
+    margin: 10px;
+    color: var(--rose);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    background: var(--brown);
+    color: white;
+    padding: 23px;
+}
+
+@media(max-width:700px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Biruntha R</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internship">Internship</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Hello, I'm Biruntha R</h1>
+        <h3>Computer Science Engineering Student</h3>
+        <p>
+            Passionate about technology, programming,
+            creativity and continuous learning.
+            I enjoy exploring new ideas and building
+            meaningful projects through technology.
+        </p>
+        <a href="#about" class="btn">Discover More</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I am Biruntha R, currently pursuing B.E.
+            Computer Science and Engineering at
+            Ramco Institute of Technology, Rajapalayam.
+
+            I am enthusiastic about programming,
+            software development and emerging technologies.
+            I enjoy learning new skills, solving problems
+            and developing practical applications.
+
+            My goal is to continuously improve my knowledge
+            and build a successful career in the technology field.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="light-section" id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p>Ramco Institute of Technology</p>
+            <p>2024 – 2028</p>
+            <p><b>CGPA:</b> 7.83 / 10</p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary (12th)</h3>
+            <p>Kalaivani Matric Higher Secondary School</p>
+            <p>2022 – 2024</p>
+            <p><b>Percentage:</b> 84.5%</p>
+        </div>
+
+        <div class="card">
+            <h3>SSLC (10th)</h3>
+            <p>St. Francis De Sales Matric High School</p>
+            <p>2020 – 2021</p>
+            <p><b>Percentage:</b> 80.8%</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <span>Python</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>SQL</span>
+        <span>MySQL</span>
+        <span>Excel</span>
+        <span>React</span>
+        <span>FastAPI</span>
+        <span>Git</span>
+        <span>GitHub</span>
+    </div>
+
+    <h3 class="subheading">Currently Learning</h3>
+
+    <div class="skills">
+        <span>Data Analytics</span>
+        <span>Power BI</span>
+        <span>Statistics</span>
+        <span>Advanced SQL</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="light-section" id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Student Placement Readiness Tracker</h3>
+            <p>
+                A web application designed to track student
+                profiles, technical skills, coding progress
+                and placement readiness through student
+                and mentor dashboards.
+            </p>
+            <p><b>Technologies:</b> Python, Flask, Excel</p>
+            <a class="project-link"
+            href="https://github.com/biruntharamesh40-netizen/Student-Placement-Readiness-Tracker"
+            target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Client Project Tracking System</h3>
+            <p>
+                A web-based application developed to
+                manage and track client projects with
+                database integration.
+            </p>
+            <p><b>Technologies:</b> Python, Flask, MySQL</p>
+            <a class="project-link"
+            href="https://github.com/biruntharamesh40-netizen/Client-Project-Tracking-System"
+            target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>QoS-Based Network Packet Scheduling</h3>
+            <p>
+                An academic project focused on Quality
+                of Service concepts and network packet
+                scheduling techniques.
+            </p>
+            <p><b>Domain:</b> Computer Networks</p>
+        </div>
+
+        <div class="card">
+            <h3>Image Generation Using DCGAN and DDPM</h3>
+            <p>
+                An academic project exploring image
+                generation using deep learning techniques.
+            </p>
+            <p><b>Domain:</b> Artificial Intelligence and Machine Learning</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- INTERNSHIP -->
+
+<section id="internship">
+    <h2 class="section-title">Internship Experience</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Full Stack Development Intern</h3>
+            <p><b>Raam TechLink</b> – Sivakasi</p>
+            <p>June 2026</p>
+            <p>
+                Gained practical exposure to backend
+                development using FastAPI and frontend
+                development using React. Worked with
+                Node.js, MongoDB and Git/GitHub during
+                the internship.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+
+<section class="light-section" id="certificates">
+    <h2 class="section-title">Certifications & Achievements</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Python for Data Science</h3>
+            <p>NPTEL – IIT Madras</p>
+            <p>Elite Certification</p>
+        </div>
+
+        <div class="card">
+            <h3>Database Management Systems</h3>
+            <p>NPTEL – IIT Kharagpur</p>
+            <p>Elite Certification</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Computing Foundation</h3>
+            <p>Coursera</p>
+        </div>
+
+        <div class="card">
+            <h3>Endpoint Security</h3>
+            <p>Cisco</p>
+        </div>
+
+        <div class="card">
+            <h3>MongoDB Academy</h3>
+            <p>Completed multiple learning badges</p>
+        </div>
+
+        <div class="card">
+            <h3>Professional Membership</h3>
+            <p>IEI and ISTE</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+
+    <div class="contact">
+        <p>
+            Thank you for visiting my portfolio!
+            Feel free to connect with me.
+        </p>
+
+        <a href="https://github.com/biruntharamesh40-netizen"
+        target="_blank">GitHub</a>
+
+        <a href="https://www.linkedin.com/"
+        target="_blank">LinkedIn</a>
+
+        <p style="margin-top:20px;">
+            Email: Add your email address here
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Biruntha R | Personal Portfolio</p>
+    <p>Designed with passion and continuous learning.</p>
+</footer>
+
+</body>
+</html>
