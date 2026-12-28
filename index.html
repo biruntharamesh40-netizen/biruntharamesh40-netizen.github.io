@@ -1,10 +1,10 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio of Biruntha R, Computer Science and Engineering student interested in programming and technology.">
 <title>Biruntha R | Personal Portfolio</title>
 
 <style>
@@ -69,7 +69,7 @@ nav a:hover {
 
 .hero {
     min-height: 470px;
-    background: linear-gradient(120deg, #FAD1C3, #FFF4EC);
+    background: linear-gradient(120deg, var(--peach), var(--cream));
     display: flex;
     justify-content: center;
     align-items: center;
@@ -106,14 +106,17 @@ nav a:hover {
     border-radius: 30px;
     margin-top: 15px;
     font-weight: 600;
+    transition: 0.3s;
 }
 
 .btn:hover {
     background: var(--brown);
+    transform: translateY(-2px);
 }
 
 section {
     padding: 65px 9%;
+    scroll-margin-top: 80px;
 }
 
 .section-title {
@@ -131,7 +134,7 @@ section {
 }
 
 .light-section {
-    background: #FFFFFF;
+    background: var(--white);
 }
 
 .grid {
@@ -146,11 +149,12 @@ section {
     padding: 25px;
     box-shadow: 0 4px 15px #704c4310;
     border: 1px solid #F4DCD2;
-    transition: transform .3s;
+    transition: transform .3s, box-shadow .3s;
 }
 
 .card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 8px 20px #704c4320;
 }
 
 .card h3 {
@@ -160,6 +164,7 @@ section {
 
 .card p {
     font-size: 15px;
+    margin-bottom: 5px;
 }
 
 .skills {
@@ -194,6 +199,7 @@ section {
 
 .project-link:hover {
     color: var(--brown);
+    text-decoration: underline;
 }
 
 .contact {
@@ -206,6 +212,10 @@ section {
     color: var(--rose);
     font-weight: bold;
     text-decoration: none;
+}
+
+.contact a:hover {
+    color: var(--brown);
 }
 
 footer {
@@ -230,8 +240,16 @@ footer {
         font-size: 34px;
     }
 
+    .hero h3 {
+        font-size: 19px;
+    }
+
     section {
         padding: 45px 6%;
+    }
+
+    .section-title {
+        font-size: 26px;
     }
 }
 </style>
@@ -241,6 +259,7 @@ footer {
 
 <header>
     <div class="logo">Biruntha R</div>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -259,12 +278,14 @@ footer {
     <div class="hero-content">
         <h1>Hello, I'm Biruntha R</h1>
         <h3>Computer Science Engineering Student</h3>
+
         <p>
             Passionate about technology, programming,
             creativity and continuous learning.
             I enjoy exploring new ideas and building
             meaningful projects through technology.
         </p>
+
         <a href="#about" class="btn">Discover More</a>
     </div>
 </section>
@@ -273,6 +294,7 @@ footer {
 
 <section id="about">
     <h2 class="section-title">About Me</h2>
+
     <div class="about">
         <p>
             I am Biruntha R, currently pursuing B.E.
@@ -296,11 +318,12 @@ footer {
     <h2 class="section-title">Education</h2>
 
     <div class="grid">
+
         <div class="card">
             <h3>B.E. Computer Science and Engineering</h3>
             <p>Ramco Institute of Technology</p>
             <p>2024 – 2028</p>
-            <p><b>CGPA:</b> 7.83 / 10</p>
+            <p><b>CGPA:</b> 7.74 / 10</p>
         </div>
 
         <div class="card">
@@ -316,6 +339,7 @@ footer {
             <p>2020 – 2021</p>
             <p><b>Percentage:</b> 80.8%</p>
         </div>
+
     </div>
 </section>
 
@@ -356,50 +380,66 @@ footer {
 
     <div class="grid">
 
+        <!-- PROJECT 1 -->
+
         <div class="card">
             <h3>Student Placement Readiness Tracker</h3>
+
             <p>
                 A web application designed to track student
                 profiles, technical skills, coding progress
                 and placement readiness through student
                 and mentor dashboards.
             </p>
+
             <p><b>Technologies:</b> Python, Flask, Excel</p>
+
             <a class="project-link"
-            href="https://github.com/biruntharamesh40-netizen/Student-Placement-Readiness-Tracker"
-            target="_blank">View Project →</a>
+               href="https://github.com/biruntharamesh40-netizen/Student-Placement-Readiness-Tracker"
+               target="_blank" rel="noopener noreferrer">
+                View Project →
+            </a>
         </div>
+
+        <!-- PROJECT 2 -->
 
         <div class="card">
             <h3>Client Project Tracking System</h3>
+
             <p>
                 A web-based application developed to
                 manage and track client projects with
                 database integration.
             </p>
+
+            <p><b>Domain:</b> Full Stack Development</p>
             <p><b>Technologies:</b> Python, Flask, MySQL</p>
+
             <a class="project-link"
-            href="https://github.com/biruntharamesh40-netizen/Client-Project-Tracking-System"
-            target="_blank">View Project →</a>
+               href="https://github.com/biruntharamesh40-netizen/Client-Project-Tracking-System"
+               target="_blank" rel="noopener noreferrer">
+                View Project →
+            </a>
         </div>
+
+        <!-- PROJECT 3 -->
 
         <div class="card">
             <h3>QoS-Based Network Packet Scheduling</h3>
+
             <p>
                 An academic project focused on Quality
                 of Service concepts and network packet
                 scheduling techniques.
             </p>
-            <p><b>Domain:</b> Computer Networks</p>
-        </div>
 
-        <div class="card">
-            <h3>Image Generation Using DCGAN and DDPM</h3>
-            <p>
-                An academic project exploring image
-                generation using deep learning techniques.
-            </p>
-            <p><b>Domain:</b> Artificial Intelligence and Machine Learning</p>
+            <p><b>Domain:</b> Computer Networks</p>
+
+            <a class="project-link"
+               href="https://github.com/biruntharamesh40-netizen/QoS-Based-Network-Packet-Scheduling-CN"
+               target="_blank" rel="noopener noreferrer">
+                View Project →
+            </a>
         </div>
 
     </div>
@@ -411,10 +451,13 @@ footer {
     <h2 class="section-title">Internship Experience</h2>
 
     <div class="grid">
+
         <div class="card">
             <h3>Full Stack Development Intern</h3>
+
             <p><b>Raam TechLink</b> – Sivakasi</p>
             <p>June 2026</p>
+
             <p>
                 Gained practical exposure to backend
                 development using FastAPI and frontend
@@ -423,6 +466,7 @@ footer {
                 the internship.
             </p>
         </div>
+
     </div>
 </section>
 
@@ -474,22 +518,30 @@ footer {
     <h2 class="section-title">Let's Connect</h2>
 
     <div class="contact">
+
         <p>
             Thank you for visiting my portfolio!
             Feel free to connect with me.
         </p>
 
         <a href="https://github.com/biruntharamesh40-netizen"
-        target="_blank">GitHub</a>
+           target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
 
         <a href="https://www.linkedin.com/"
-        target="_blank">LinkedIn</a>
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn
+        </a>
 
         <p style="margin-top:20px;">
             Email: Add your email address here
         </p>
+
     </div>
 </section>
+
+<!-- FOOTER -->
 
 <footer>
     <p>© 2026 Biruntha R | Personal Portfolio</p>
