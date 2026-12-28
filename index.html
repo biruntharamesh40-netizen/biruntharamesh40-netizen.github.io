@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Biruntha R - Computer Science Engineering student and aspiring Data Analyst.">
-<title>Biruntha R | Portfolio</title>
+<title>Biruntha R | Personal Portfolio</title>
 
 <style>
 :root {
@@ -25,16 +25,16 @@
     scroll-behavior: smooth;
 }
 
+html {
+    scroll-padding-top: 100px;
+}
+
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     background: linear-gradient(135deg, #FFF7F2, #FCE5DC, #FFF4EC);
     color: var(--dark);
     line-height: 1.7;
     overflow-x: hidden;
-}
-
-html {
-    scroll-padding-top: 100px;
 }
 
 /* BACKGROUND DECORATION */
@@ -76,7 +76,7 @@ header {
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
-    background: rgba(255, 255, 255, 0.65);
+    background: rgba(255,255,255,0.65);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
     border: 1px solid rgba(255,255,255,0.8);
@@ -213,6 +213,8 @@ section {
     font-size: 14px;
 }
 
+/* GLASSMORPHISM CARDS */
+
 .glass-card {
     background: rgba(255,255,255,0.58);
     backdrop-filter: blur(16px);
@@ -242,9 +244,9 @@ section {
 
 .stats-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    max-width: 850px;
+    max-width: 600px;
     margin: 40px auto 0;
 }
 
@@ -502,7 +504,7 @@ footer {
     }
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE DESIGN */
 
 @media(max-width:850px) {
     header {
@@ -598,7 +600,7 @@ footer {
 
         <h1>Hello, I'm <span>Biruntha R.</span></h1>
 
-        <h3>Aspiring Data Analyst | Technology Enthusiast</h3>
+        <h3>Aspiring Data Analyst</h3>
 
         <p>
             I am passionate about technology, programming
@@ -648,11 +650,6 @@ footer {
     </div>
 
     <div class="stats-grid reveal">
-
-        <div class="glass-card stat-card">
-            <h3>03</h3>
-            <p>Academic Projects</p>
-        </div>
 
         <div class="glass-card stat-card">
             <h3>7.74</h3>
@@ -750,9 +747,17 @@ footer {
     </div>
 
     <div class="filters reveal">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-        <button class="filter-btn" data-filter="networks">Computer Networks</button>
+        <button class="filter-btn active" data-filter="all">
+            All Projects
+        </button>
+
+        <button class="filter-btn" data-filter="fullstack">
+            Full Stack
+        </button>
+
+        <button class="filter-btn" data-filter="networks">
+            Computer Networks
+        </button>
     </div>
 
     <div class="grid">
@@ -928,13 +933,22 @@ footer {
                 GitHub ↗
             </a>
 
-            <!-- Replace # with your actual LinkedIn profile URL -->
-            <!-- <a href="YOUR_LINKEDIN_URL" target="_blank">LinkedIn ↗</a> -->
+            <a href="https://www.linkedin.com/in/biruntha-r2006"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+
+            <a href="mailto:biruntharamesh40@gmail.com">
+                Email ✉
+            </a>
 
         </div>
 
         <p style="margin-top:22px;">
-            Email: Add your professional email address here
+            <a href="mailto:biruntharamesh40@gmail.com"
+               style="color:var(--rose); text-decoration:none; font-weight:700;">
+                biruntharamesh40@gmail.com
+            </a>
         </p>
 
     </div>
